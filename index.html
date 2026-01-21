@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>唐山市元凯化玻仪器有限公司 - 专业危险化学品经营服务商</title>
+    
+    <!-- 引入Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 引入Font Awesome图标库 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS自定义配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        // 主色调：深蓝色
+                        primary: '#0066CC',
+                        // 辅助色：安全绿
+                        safety: '#0a4b30',
+                        // 中性色
+                        dark: '#1a1a1a',
+                        light: '#f5f5f5',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- 自定义样式 -->
+    <style>
+        /* 全局样式 */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+        
+        /* 文字阴影效果，增强可读性 */
+        .hero-shadow {
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        /* 卡片悬浮效果 */
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* 导航栏滚动时的阴影效果 */
+        .navbar-scrolled {
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 响应式图片 */
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body class="bg-light text-dark">
+    
+    <!-- ==================== 导航栏 ==================== -->
+    <header id="navbar" class="bg-white sticky top-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 lg:h-20">
+                <!-- Logo区域 -->
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-shield-alt text-safety text-2xl lg:text-3xl"></i>
+                    <span class="text-lg lg:text-xl font-bold text-primary">元凯化玻仪器</span>
+                </div>
+                
+                <!-- 桌面端导航菜单 -->
+                <nav class="hidden lg:flex space-x-8">
+                    <a href="#home" class="text-dark hover:text-primary font-medium transition">首页</a>
+                    <a href="#about" class="text-dark hover:text-primary font-medium transition">关于我们</a>
+                    <a href="#business" class="text-dark hover:text-primary font-medium transition">核心业务</a>
+                    <a href="#safety" class="text-dark hover:text-primary font-medium transition">安全合规</a>
+                    <a href="#contact" class="text-dark hover:text-primary font-medium transition">联系我们</a>
+                </nav>
+            
+            <!-- 移动端菜单按钮 -->
+                <button id="mobileMenuBtn" class="lg:hidden text-dark text-2xl focus:outline-none" aria-label="打开菜单">
+                    <i class="fas fa-bars"></i>
+            </button>
+            </div>
+            
+            <!-- 移动端折叠菜单 -->
+            <div id="mobileMenu" class="hidden lg:hidden border-t border-gray-200 py-4">
+                <nav class="flex flex-col space-y-3">
+                    <a href="#home" class="text-dark hover:text-primary font-medium py-2 transition">首页</a>
+                    <a href="#about" class="text-dark hover:text-primary font-medium py-2 transition">关于我们</a>
+                    <a href="#business" class="text-dark hover:text-primary font-medium py-2 transition">核心业务</a>
+                    <a href="#safety" class="text-dark hover:text-primary font-medium py-2 transition">安全合规</a>
+                    <a href="#contact" class="text-dark hover:text-primary font-medium py-2 transition">联系我们</a>
+            </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 首页横幅 ==================== -->
+    <section id="home" class="bg-gradient-to-r from-primary to-safety text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-6 hero-shadow">
+                    唐山市元凯化玻仪器有限公司
+                </h1>
+                <p class="text-lg md:text-xl lg:text-2xl mb-8 opacity-95">
+                    专业危险化学品经营 · 安全合规 · 品质保障
+                </p>
+                <p class="text-base md:text-lg mb-10 opacity-90 max-w-2xl mx-auto">
+                    经相关部门批准设立的合法危险化学品经营单位，致力于为化工、科研、实验室等领域提供专业的化学品及仪器设备解决方案
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#contact" class="bg-white text-primary px-8 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition inline-block">
+                        立即咨询 <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+                    <a href="#business" class="bg-transparent border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-primary transition inline-block">
+                        了解业务
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 关于我们 ==================== -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <!-- 标题 -->
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">关于我们</h2>
+                    <div class="w-20 h-1 bg-safety mx-auto"></div>
+                </div>
+                
+                <!-- 内容区域 -->
+                <div class="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">
+                    <!-- 左侧：公司介绍 -->
+                    <div class="space-y-6">
+                    <div>
+                            <h3 class="text-2xl font-bold text-primary mb-4">
+                                <i class="fas fa-building text-safety mr-2"></i>
+                                公司简介
+                            </h3>
+                            <p class="text-gray-700 leading-relaxed text-lg">
+                            唐山市元凯化玻仪器有限公司是经相关部门批准设立的合法危险化学品经营单位，专注于为化工、科研、实验室等领域提供专业的化学品及仪器设备解决方案。
+                        </p>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-2xl font-bold text-primary mb-4">
+                                <i class="fas fa-certificate text-safety mr-2"></i>
+                                资质认证
+                            </h3>
+                            <p class="text-gray-700 leading-relaxed text-lg">
+                            公司严格遵守《危险化学品安全管理条例》等相关法律法规，具备完整的危险化学品经营资质，确保所有经营活动合法合规、安全可控。
+                        </p>
+                        </div>
+                        
+                        <div>
+                            <h3 class="text-2xl font-bold text-primary mb-4">
+                                <i class="fas fa-handshake text-safety mr-2"></i>
+                                服务承诺
+                            </h3>
+                            <p class="text-gray-700 leading-relaxed text-lg">
+                            凭借专业的技术团队、完善的质量管控体系和优质的售后服务，我们已成为唐山地区化工行业值得信赖的合作伙伴。
+                        </p>
+                        </div>
+                    </div>
+                    
+                    <!-- 右侧：核心优势 -->
+                    <div class="bg-gradient-to-br from-primary/5 to-safety/5 p-8 rounded-lg border-l-4 border-primary">
+                        <h3 class="text-2xl font-bold text-primary mb-6">核心优势</h3>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-safety text-xl mr-3 mt-1"></i>
+                                <span class="text-gray-700 text-lg">合法的危险化学品经营许可证，资质齐全</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-safety text-xl mr-3 mt-1"></i>
+                                <span class="text-gray-700 text-lg">专业的安全管理团队，经验丰富</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-safety text-xl mr-3 mt-1"></i>
+                                <span class="text-gray-700 text-lg">完善的质量控制体系，严格把关</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-safety text-xl mr-3 mt-1"></i>
+                                <span class="text-gray-700 text-lg">全方位的售后服务保障，值得信赖</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-safety text-xl mr-3 mt-1"></i>
+                                <span class="text-gray-700 text-lg">产品品类齐全，按需定制服务</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 核心业务 ==================== -->
+    <section id="business" class="py-16 md:py-24 bg-gradient-to-b from-light to-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <!-- 标题 -->
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">核心业务</h2>
+                    <div class="w-20 h-1 bg-safety mx-auto mb-4"></div>
+                    <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                        提供全方位的化学品及仪器设备解决方案，满足不同领域的专业需求
+                    </p>
+                </div>
+                
+                <!-- 业务卡片网格 -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+                    <!-- 业务卡片1：危险化学品经营 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8 card-hover">
+                        <div class="bg-primary/10 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                            <i class="fas fa-flask text-primary text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">危险化学品经营</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            凭有效许可证核定范围经营各类危险化学品，严格遵循安全管理规范，确保全流程安全可控。
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li><i class="fas fa-check text-safety mr-2"></i>持有合法经营许可证</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>符合国家相关规定</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>全程安全监管</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 业务卡片2：玻璃仪器 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8 card-hover">
+                        <div class="bg-primary/10 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                            <i class="fas fa-vial text-primary text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">玻璃仪器销售</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            供应各类实验室玻璃仪器，品质优良，规格齐全，满足科研和生产检测需求。
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li><i class="fas fa-check text-safety mr-2"></i>烧杯、烧瓶、滴定管</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>容量瓶、移液管</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>各类实验室器皿</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 业务卡片3：化学试剂 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8 card-hover">
+                        <div class="bg-primary/10 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                            <i class="fas fa-tint text-primary text-3xl"></i>
+                </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">化学试剂供应</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            提供分析纯、化学纯、优级纯等各类规格化学试剂，品类齐全，质量可靠，按需定制。
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li><i class="fas fa-check text-safety mr-2"></i>分析纯、化学纯试剂</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>优级纯、基准试剂</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>按需定制服务</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 业务卡片4：实验室设备 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8 card-hover">
+                        <div class="bg-primary/10 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                            <i class="fas fa-microscope text-primary text-3xl"></i>
+                </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">实验室设备销售</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            提供各类实验室设备及配件，涵盖分析仪器、实验台、通风设备等，支持一站式采购。
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li><i class="fas fa-check text-safety mr-2"></i>分析仪器设备</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>实验台及通风设备</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>实验室配件耗材</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- 业务卡片5：化工技术咨询 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8 card-hover sm:col-span-2 lg:col-span-1">
+                        <div class="bg-primary/10 w-16 h-16 rounded-lg flex items-center justify-center mb-6">
+                            <i class="fas fa-user-graduate text-primary text-3xl"></i>
+                </div>
+                        <h3 class="text-xl font-bold text-primary mb-4">化工技术咨询</h3>
+                        <p class="text-gray-600 leading-relaxed mb-4">
+                            提供化工技术咨询、危险化学品安全管理咨询、实验室建设规划等专业技术服务。
+                        </p>
+                        <ul class="text-sm text-gray-500 space-y-2">
+                            <li><i class="fas fa-check text-safety mr-2"></i>技术咨询服务</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>安全管理咨询</li>
+                            <li><i class="fas fa-check text-safety mr-2"></i>实验室规划设计</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 安全合规 ==================== -->
+    <section id="safety" class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <!-- 标题 -->
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">安全合规</h2>
+                    <div class="w-20 h-1 bg-safety mx-auto mb-4"></div>
+                    <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                        严格遵守国家法律法规，建立健全安全管理制度，确保合规经营
+                    </p>
+                </div>
+                
+                <!-- 许可证展示区域 -->
+                <div class="bg-gradient-to-r from-primary/10 to-safety/10 rounded-xl p-6 md:p-10 mb-12 border-l-4 border-primary">
+                    <div class="flex items-start">
+                        <div class="bg-primary text-white w-16 h-16 rounded-lg flex items-center justify-center flex-shrink-0 mr-6">
+                            <i class="fas fa-certificate text-2xl"></i>
+                        </div>
+                        <div class="flex-1">
+                            <h3 class="text-2xl font-bold text-primary mb-4">危险化学品经营许可证</h3>
+                            <p class="text-gray-700 text-lg mb-4 leading-relaxed">
+                                公司已取得《危险化学品经营许可证》，许可证编号：<strong class="text-safety">13020913202600005</strong>，核定经营品种及范围符合国家相关规定。
+                            </p>
+                            <p class="text-gray-700 text-lg leading-relaxed">
+                                所有经营活动均严格按照许可证核定范围开展，定期接受监管部门检查，确保合规经营。我们承诺所有业务操作均符合《危险化学品安全管理条例》等相关法律法规要求。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 安全管理制度卡片 -->
+                <div class="grid md:grid-cols-3 gap-6 md:gap-8">
+                    <!-- 卡片1：安全管理制度 -->
+                    <div class="bg-white border-2 border-safety/20 rounded-lg p-6 md:p-8 text-center card-hover">
+                        <div class="bg-safety text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-clipboard-check text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-primary mb-4">安全管理制度</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            建立完善的安全管理制度和操作规程，制定详细的应急预案，确保危险化学品存储、运输、销售全流程安全可控。
+                        </p>
+                    </div>
+                    
+                    <!-- 卡片2：专业培训 -->
+                    <div class="bg-white border-2 border-safety/20 rounded-lg p-6 md:p-8 text-center card-hover">
+                        <div class="bg-safety text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-chalkboard-teacher text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-primary mb-4">专业培训</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            全员定期参加危险化学品安全知识培训和安全操作规程培训，通过专业考核，持证上岗，确保人员素质符合要求。
+                        </p>
+                    </div>
+                    
+                    <!-- 卡片3：资质齐全 -->
+                    <div class="bg-white border-2 border-safety/20 rounded-lg p-6 md:p-8 text-center card-hover">
+                        <div class="bg-safety text-white w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-shield-alt text-3xl"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-primary mb-4">资质齐全</h4>
+                        <p class="text-gray-600 leading-relaxed">
+                            具备完整的经营资质和备案手续，所有证照齐全有效，定期接受监管部门检查，确保经营活动的合法性和规范性。
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- 安全承诺 -->
+                <div class="mt-12 bg-safety text-white rounded-xl p-8 md:p-10 text-center">
+                    <i class="fas fa-handshake text-4xl mb-4"></i>
+                    <h3 class="text-2xl font-bold mb-4">我们的安全承诺</h3>
+                    <p class="text-lg opacity-95 max-w-3xl mx-auto leading-relaxed">
+                        安全第一，合规经营。我们始终将安全生产放在首位，严格遵守国家法律法规，建立健全安全管理体系，
+                        为客户提供安全、可靠、合规的产品和服务，为危险化学品行业的健康发展贡献力量。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 联系我们 ==================== -->
+    <section id="contact" class="py-16 md:py-24 bg-gradient-to-b from-light to-white">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <!-- 标题 -->
+                <div class="text-center mb-12 md:mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">联系我们</h2>
+                    <div class="w-20 h-1 bg-safety mx-auto mb-4"></div>
+                    <p class="text-gray-600 text-lg max-w-2xl mx-auto">
+                        如有任何业务咨询或合作意向，欢迎随时与我们联系
+                    </p>
+                </div>
+                
+                <!-- 联系方式网格 -->
+                <div class="grid md:grid-cols-2 gap-8 lg:gap-12">
+                    <!-- 左侧：联系信息 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-6">
+                            <i class="fas fa-address-card text-safety mr-2"></i>
+                            联系方式
+                        </h3>
+                        
+                        <div class="space-y-6">
+                            <!-- 地址 -->
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-map-marker-alt text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg text-gray-800 mb-1">公司地址</h4>
+                                    <p class="text-gray-600 leading-relaxed">
+                                        唐山市曹妃甸工业区金岛大厦化学产业园区管委会办公楼H504-10
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- 电话 -->
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-phone text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg text-gray-800 mb-1">联系电话</h4>
+                                    <p class="text-gray-600 leading-relaxed">
+                                        郑经理：<a href="tel:18603254681" class="text-primary hover:underline">18603254681</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- 邮箱 -->
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-envelope text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg text-gray-800 mb-1">电子邮箱</h4>
+                                    <p class="text-gray-600">
+                                        <a href="mailto:3161921340@qq.com" class="text-primary hover:underline">
+                                            3161921340@qq.com
+                                        </a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <!-- 营业时间 -->
+                            <div class="flex items-start">
+                                <div class="bg-primary/10 w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0 mr-4">
+                                    <i class="fas fa-clock text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-lg text-gray-800 mb-1">营业时间</h4>
+                                    <p class="text-gray-600">
+                                        周一至周六：8:00-18:00<br>
+                                        周日及法定节假日：休息
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- 右侧：留言表单 -->
+                    <div class="bg-white rounded-lg shadow-md p-6 md:p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-6">
+                            <i class="fas fa-comments text-safety mr-2"></i>
+                            在线留言
+                        </h3>
+                        
+                        <form id="contactForm" class="space-y-5">
+                            <!-- 姓名输入 -->
+                            <div>
+                                <label for="name" class="block text-gray-700 font-medium mb-2">
+                                    姓名 <span class="text-red-500">*</span>
+                                </label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition"
+                                    placeholder="请输入您的姓名"
+                                >
+                            </div>
+                            
+                            <!-- 电话输入 -->
+                            <div>
+                                <label for="phone" class="block text-gray-700 font-medium mb-2">
+                                    联系电话 <span class="text-red-500">*</span>
+                                </label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone"
+                                    required
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition"
+                                    placeholder="请输入您的联系电话"
+                                >
+                            </div>
+                            
+                            <!-- 留言内容 -->
+                            <div>
+                                <label for="message" class="block text-gray-700 font-medium mb-2">
+                                    留言内容
+                                </label>
+                                <textarea 
+                                    id="message" 
+                                    name="message"
+                                    rows="5"
+                                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition resize-none"
+                                    placeholder="请输入您的咨询内容或需求..."
+                                ></textarea>
+                            </div>
+                            
+                            <!-- 提交按钮 -->
+                            <button 
+                                type="submit"
+                                class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary/90 transition focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"
+                            >
+                                <i class="fas fa-paper-plane mr-2"></i>
+                                提交留言
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="bg-gradient-to-r from-dark to-gray-800 text-white py-12">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <!-- 页脚内容网格 -->
+                <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                    <!-- 公司信息 -->
+                <div>
+                        <h3 class="text-xl font-bold mb-4 flex items-center">
+                            <i class="fas fa-shield-alt text-safety mr-2"></i>
+                            元凯化玻仪器
+                        </h3>
+                        <p class="text-gray-400 leading-relaxed mb-4">
+                            专业的危险化学品经营单位，致力于为客户提供安全、合规、优质的产品和服务。
+                        </p>
+                    <div class="flex space-x-4">
+                            <a href="#" class="text-gray-400 hover:text-white transition" aria-label="微信">
+                                <i class="fab fa-weixin text-2xl"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition" aria-label="电话">
+                                <i class="fas fa-phone text-xl"></i>
+                            </a>
+                            <a href="#" class="text-gray-400 hover:text-white transition" aria-label="邮箱">
+                                <i class="fas fa-envelope text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <!-- 快速导航 -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">快速导航</h4>
+                        <ul class="space-y-2">
+                            <li><a href="#home" class="text-gray-400 hover:text-white transition">首页</a></li>
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition">关于我们</a></li>
+                            <li><a href="#business" class="text-gray-400 hover:text-white transition">核心业务</a></li>
+                            <li><a href="#safety" class="text-gray-400 hover:text-white transition">安全合规</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-white transition">联系我们</a></li>
+                        </ul>
+                </div>
+                    
+                    <!-- 核心业务 -->
+                <div>
+                        <h4 class="text-lg font-semibold mb-4">核心业务</h4>
+                        <ul class="space-y-2 text-gray-400">
+                            <li>危险化学品经营</li>
+                            <li>玻璃仪器销售</li>
+                            <li>化学试剂供应</li>
+                            <li>实验室设备销售</li>
+                            <li>化工技术咨询</li>
+                    </ul>
+                    </div>
+                    
+                    <!-- 安全提示 -->
+                    <div>
+                        <h4 class="text-lg font-semibold mb-4">安全提示</h4>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            危险化学品经营需严格遵守国家法律法规，严禁无证经营、超范围经营。本公司所有经营活动均合法合规，确保安全第一。
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- 版权信息 -->
+                <div class="border-t border-gray-700 pt-8 text-center">
+                    <p class="text-gray-400 text-sm">
+                        © 2025 唐山市元凯化玻仪器有限公司 版权所有 | 
+                        危险化学品经营许可证：13020913202600005
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== JavaScript 脚本 ==================== -->
+    <script>
+        // 使用立即执行函数，避免全局变量污染
+        (function() {
+            'use strict';
+            
+            // ========== 移动端菜单切换 ==========
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const menuIcon = mobileMenuBtn?.querySelector('i');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    // 切换菜单显示/隐藏
+                    mobileMenu.classList.toggle('hidden');
+                    
+                    // 切换菜单图标（汉堡菜单 ↔ 关闭图标）
+                    if (menuIcon) {
+                        if (mobileMenu.classList.contains('hidden')) {
+                            menuIcon.classList.remove('fa-times');
+                            menuIcon.classList.add('fa-bars');
+                        } else {
+                            menuIcon.classList.remove('fa-bars');
+                            menuIcon.classList.add('fa-times');
+                        }
+                    }
+                });
+            }
+            
+            // ========== 导航栏滚动效果 ==========
+            const navbar = document.getElementById('navbar');
+            let lastScrollTop = 0;
+            
+            window.addEventListener('scroll', function() {
+                const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+                
+                // 滚动超过50px时添加阴影效果
+                if (scrollTop > 50) {
+                    navbar?.classList.add('navbar-scrolled');
+                } else {
+                    navbar?.classList.remove('navbar-scrolled');
+                }
+                
+                lastScrollTop = scrollTop;
+            }, { passive: true });
+            
+            // ========== 平滑滚动 ==========
+            // 使用事件委托，监听所有锚点链接的点击
+            document.addEventListener('click', function(e) {
+                const anchor = e.target.closest('a[href^="#"]');
+                
+                if (!anchor || anchor.getAttribute('href') === '#') return;
+                
+                const targetId = anchor.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    e.preventDefault();
+                    
+                    // 计算目标位置（考虑固定导航栏高度）
+                    const headerOffset = 80;
+                    const elementPosition = targetElement.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    
+                    // 平滑滚动到目标位置
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                    
+                    // 移动端：点击链接后关闭菜单
+                    if (mobileMenu && !mobileMenu.classList.contains('hidden') && window.innerWidth < 1024) {
+                        mobileMenu.classList.add('hidden');
+                        if (menuIcon) {
+                            menuIcon.classList.remove('fa-times');
+                            menuIcon.classList.add('fa-bars');
+                        }
+                    }
+                }
+            });
+            
+            // ========== 表单提交处理 ==========
+            const contactForm = document.getElementById('contactForm');
+            
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault(); // 阻止表单默认提交行为
+                    
+                    // 获取表单数据
+                    const formData = new FormData(contactForm);
+                    const name = formData.get('name');
+                    const phone = formData.get('phone');
+                    const message = formData.get('message');
+                    
+                    // 简单的表单验证
+                    if (!name || !phone) {
+                        alert('请填写必填项（姓名和联系电话）');
+                        return;
+                    }
+                    
+                    // 手机号格式验证（简单验证）
+                    const phonePattern = /^1[3-9]\d{9}$/;
+                    if (!phonePattern.test(phone.trim())) {
+                        alert('请输入正确的手机号码');
+                        return;
+                    }
+                    
+                    // 这里可以添加实际的表单提交逻辑
+                    // 例如：发送到服务器、显示成功消息等
+                    
+                    // 模拟提交成功
+                    alert('感谢您的留言！我们会尽快与您联系。');
+                    
+                    // 重置表单
+                    contactForm.reset();
+                });
+            }
+            
+            // ========== 页面加载完成后的初始化 ==========
+            document.addEventListener('DOMContentLoaded', function() {
+                console.log('唐山市元凯化玻仪器有限公司网站已加载完成');
+            });
+            
+        })();
+    </script>
+</body>
+</html>
